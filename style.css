@@ -1,5 +1,5 @@
 body{
-   background-color: rgb(255, 255, 142)
+   background-color: rgb(12, 12, 12)
 }
 .navbar{
     display: flex;
@@ -45,7 +45,7 @@ color: rgb(127, 255, 206);
 
 .switch{
     margin-top: 20px;
-    width: 250px;
+    width: 50px;
     height : 25px;
     position: relative;
     display: inline-block;
@@ -59,7 +59,7 @@ color: rgb(127, 255, 206);
 .slider{
 position: absolute;
 cursor: pointer;
-background-color: rgb(255, 255, 255);
+background-color: rgb(201, 154, 255);
 top: 0;
 bottom: 0;
 left: 0;
@@ -81,16 +81,16 @@ transition: 0.4s;
 }
 input:checked + .slider{
     
-    background-color:rgb(6, 255, 6);
+    background-color:rgb(52, 6, 255);
 }
 input:checked + .slider::before{
     content: "";
-    transform: translateX(227px);
+    transform: translateX(25px);
 }
 
 .Main{
     font-size: large;
-    color: black;
+    color: rgb(255, 252, 252);
     margin-top: 30px;
 }
 
@@ -153,12 +153,14 @@ input:checked + .slider::before{
 }
 .texta{
     position: absolute;
+    color: white;
     margin-top: 10px;
     margin-left: 50px;
     flex-wrap: wrap;
 }
 .ratingsb{
         margin-left: 360px;
+        color: white;
         display: flex;
         gap: 5px;
         align-items: center;
@@ -195,12 +197,14 @@ input:checked + .slider::before{
 }
     .textb{
         position: absolute;
+        color: white;
     margin-top: 10px;
     margin-left: 20px;
     flex-wrap: wrap;
     }
     .ratings{
         margin-left: 360px;
+        color: white;
         display: flex;
         gap: 5px;
         align-items: center;
@@ -234,6 +238,7 @@ input:checked + .slider::before{
 }
 .textc {
     position: absolute;
+    color: white;
     margin-top: 10px;
     margin-left: 20px;
     flex-wrap: wrap;
@@ -242,6 +247,7 @@ input:checked + .slider::before{
 }
 .ratingsa{
         margin-left: 360px;
+        color: white;
         display: flex;
         gap: 5px;
         align-items: center;
@@ -253,10 +259,11 @@ input:checked + .slider::before{
     }
 .breakpage{
     margin-top: 150px;
-border: solid black 5px;
+border: solid rgb(98, 0, 255) 5px;
 }
 .footer{
     margin-top:60px;
+    color: white;
     display: flex;
     align-items: center;
     justify-content: center;
