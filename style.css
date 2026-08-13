@@ -9,18 +9,85 @@ body{
     padding: 0 40px;
     flex-wrap: wrap;
     
+    
 
 }
-
-
 
 .nav-links{
     display: flex;
     padding: 20px;
     gap: 40px;
     flex-wrap: wrap;
-   list-style-type: none;
+    list-style-type: none;
+    font-size: medium;
+    
+
 }
+.navbar a{
+    text-decoration: none;
+}
+.navbar a:hover{
+color: rgb(127, 255, 206);
+}
+.navbar button{
+    margin-right: 700px;
+    color: rgb(255, 0, 212);
+    background-color: burlywood;
+    font-size: large;
+}
+.new{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    margin-right: 500px;
+}
+
+
+.switch{
+    margin-top: 20px;
+    width: 250px;
+    height : 25px;
+    position: relative;
+    display: inline-block;
+    
+}
+.switch input{
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+.slider{
+position: absolute;
+cursor: pointer;
+background-color: rgb(255, 255, 255);
+top: 0;
+bottom: 0;
+left: 0;
+right: 0;
+border-radius: 24px;
+transition: 0.4s;
+}
+.slider::before{
+    content: "";
+    position: absolute;
+    background-color: rgb(5, 5, 5);
+    height: 15px;
+    width: 15px;
+    top: 4px;
+    left: 4px;
+    transition: 0.4s;
+    border-radius: 20px;
+
+}
+input:checked + .slider{
+    
+    background-color:rgb(6, 255, 6);
+}
+input:checked + .slider::before{
+    content: "";
+    transform: translateX(227px);
+}
+
 .Main{
     font-size: large;
     color: black;
@@ -54,6 +121,7 @@ body{
     margin-left: 10px;
      margin-right: 10px;
      box-sizing: border-box;
+     flex : 1 1 auto;
 
 }
 .boxa{
