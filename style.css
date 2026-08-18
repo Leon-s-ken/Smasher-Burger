@@ -121,7 +121,7 @@ input:checked + .slider::before{
     margin-left: 10px;
      margin-right: 10px;
      box-sizing: border-box;
-     flex : 1 1 auto;
+     flex : 1;
 
 }
 .boxa{
